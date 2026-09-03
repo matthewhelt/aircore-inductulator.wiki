@@ -28,11 +28,22 @@ This tool was written to aid in the physical construction of RF transformer netw
 
 Prior to starting on a software solution much searching and reading was done, here's some items I kept in my notebooks for reference:
 
-[Homebrew Your Own Inductors!](https://www.arrl.org/files/file/Technology/tis/info/pdf/9708033.pdf) by Robert H. Johns, W3JIP. Published in QST, August 1997. This is the article that started it - and introduced Wheeler formula. This article touches on techniques for larger inductor construction using readily available materials. 
+ * [Homebrew Your Own Inductors!](https://www.arrl.org/files/file/Technology/tis/info/pdf/9708033.pdf) by Robert H. Johns, W3JIP. Published in QST, August 1997. This is the article that started it - and introduced Wheeler formula. This article touches on techniques for larger inductor construction using readily available materials. 
 
-[PE2BZ notes on Wheeler's Formulas](https://pe2bz.philpem.me.uk/Power/-%20-%20Power-Design%20-%20-/HighVoltage/wheeler.htm) PE2BZ has published notes on study of another useful book, High Voltage Lab Techniques - linked below.
+ * [H. A. Wheeler, "Simple Inductance Formulas for Radio Coils", Proc. IRE 16(10), 1928.](https://ieeexplore.ieee.org/document/1669896) Obnoxiously paywalled by IEEE, there are other sources out there!
 
-[High Voltage Laboratory Technique by Craggs JD](https://archive.org/details/dli.ernet.242834) is not a modern reference - this was published in 1954. The techniques may have been supplanted - but the direct simplicity of the circuits, techniques, and measurements described help develop an intuitive understanding of physical AC/RF apparatus.
+ * [PE2BZ notes on Wheeler's Formulas](https://pe2bz.philpem.me.uk/Power/-%20-%20Power-Design%20-%20-/HighVoltage/wheeler.htm) PE2BZ has published notes on study of another useful book, High Voltage Lab Techniques - linked below.
 
+ * [High Voltage Laboratory Technique by Craggs JD](https://archive.org/details/dli.ernet.242834) is not a modern reference - this was published in 1954. The techniques may have been supplanted - but the direct simplicity of the circuits, techniques, and measurements described help develop an intuitive understanding of physical AC/RF apparatus.
+
+* [E. B. Rosa, "The Self and Mutual Inductances of Linear Conductors", Bulletin
+  of the Bureau of Standards 4(2), 1908.](https://www.scirp.org/journal/paperinformation?paperid=29914)
+
+* [F. W. Grover, *Inductance Calculations: Working Formulas and Tables*, Dover,](https://nvlpubs.nist.gov/nistpubs/ScientificPapers/nbsscientificpaper468vol18p737_A2b.pdf)
+  1946 (Nagaoka's coefficient, table 36).
+
+
+* [M. Abramowitz and I. Stegun, *Handbook of Mathematical Functions*, section
+  17.6 (AGM evaluation of elliptic integrals).](https://personal.math.ubc.ca/~cbm/aands/frameindex.htm)
 
 

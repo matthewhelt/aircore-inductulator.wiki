@@ -24,7 +24,7 @@ This tool was written to aid in the physical construction of RF transformer netw
 * 385 uH, for a 144MHz pass-band butterworth circuit
 
 
-## References
+## References and Resources
 
 Prior to starting on a software solution much searching and reading was done, here's some items I kept in my notebooks for reference:
 
@@ -42,8 +42,8 @@ Prior to starting on a software solution much searching and reading was done, he
 * [F. W. Grover, *Inductance Calculations: Working Formulas and Tables*, Dover,](https://nvlpubs.nist.gov/nistpubs/ScientificPapers/nbsscientificpaper468vol18p737_A2b.pdf)
   1946 (Nagaoka's coefficient, table 36).
 
-
 * [M. Abramowitz and I. Stegun, *Handbook of Mathematical Functions*, section
   17.6 (AGM evaluation of elliptic integrals).](https://personal.math.ubc.ca/~cbm/aands/frameindex.htm)
 
+* [Single Layer Air-Core Coil Inductance Calculator by Martin E. Meserve, K7MEM](https://www.k7mem.com/Ind_Coil_Ind_Calc.html) K7MEMs [online electronic notebook](https://www.k7mem.com/index.html) is a fantastic resource all around.
 
